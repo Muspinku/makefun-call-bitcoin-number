@@ -12,7 +12,7 @@ sharpest number-plus-reason pair wins).
 
 ## The call
 
-> Bitcoin: $41,800 at 00:00 UTC on 8 December 2026. After a 28% weekly slide, the Dec 4 flush to $42,000 on $65B volume was forced long liquidations, and price never reclaimed $46,000 on 5 Dec, so the cascade breaks the Dec 4 low, a further 3% slip, before buyers return.
+> Bitcoin: $41,800 at 00:00 UTC on 8 December 2026. After a 28% weekly slide, the Dec 4 flush to $42,000 on $65B volume was forced long-liquidation selling, and price never reclaimed $46,000 on 5 Dec, so the cascade breaks the Dec 4 low, a further 3% slip, before buyers return.
 
 ## Why this number
 
@@ -31,7 +31,7 @@ Reasoned 6 December 2026 (~02:00 UTC, BTC ~$43,150):
 
 ```sh
 node main.ts
-cat /output/entry.txt   # 269 chars, inside the 1–280 char gate
+cat /output/entry.txt   # 276 chars, inside the 1–280 char gate
 ```
 
 No network, no secrets, no dependencies — the entry text is fully
